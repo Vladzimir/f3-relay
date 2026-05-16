@@ -1,0 +1,24 @@
+{
+  "name": "vladzimir/f3-relay",
+  "description": "Simple middleware dispatcher for Fat-Free Framework",
+  "keywords": [
+    "F3",
+    "fatfree",
+    "tweaks",
+    "middleware",
+    "relay",
+    "pipeline",
+    "dispatcher"
+  ],
+  "homepage": "https://github.com/vladzimir/f3-relay",
+  "license": "GPL-3.0",
+  "autoload": {
+    "classmap": [
+      "lib/"
+    ]
+  },
+  "require": {
+    "php": "~8.3.0",
+    "bcosca/fatfree-core": "~3.9.0"
+  }
+}
